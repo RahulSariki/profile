@@ -1,0 +1,74 @@
+body {
+    background-color: pink;
+    color: black;
+    padding-top: 70px;
+}
+.navbar {
+    background-color: #333;
+}
+.highlight {
+    color: #ff0066;
+}
+.home {
+    height: 40vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.btn-custom {
+    background-color: #ff0066;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+}
+.btn-custom:hover {
+    background-color: #ff4d94;
+}
+.card {
+    background-color: white;
+    color: black;
+    margin: 10px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+.card:hover {
+    transform: translateY(-5px);
+}
+.skill-box {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 10px;
+    transition: 0.3s;
+}
+.skill-box:hover {
+    background-color: #ffe6f0;
+}
+.skill-box h4 {
+    color: #ff0066;
+}
+section {
+    padding: 25px 0;
+}
+#about h2 {
+    color: #ff0066;
+}
+#about p {
+    color: #333;
+}
+#about{
+    padding: 60px;
+}
+.about-box{
+    background-color: white;
+    margin: 20px;
+    color: black;
+}
+
+.about-card p {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 0.5rem;
+    margin-top: 2.5rem;
+}
